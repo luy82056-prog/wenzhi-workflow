@@ -1,3 +1,5 @@
+<img src="docs/project-icon.png" width="64" height="64" alt="文枝图标">
+
 # 文枝／汇智 Workflow
 
 基于 Beav/RedBox 衍生的内容创作工作台。仓库收录可独立复用的交互模块、写作工作台改动补丁与历史说明。
